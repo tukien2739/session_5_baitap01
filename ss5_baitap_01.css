@@ -1,0 +1,7 @@
+button{
+font-size: 50px;
+    border-left: 20px groove #8e0082 ;
+    border-top: 6px solid orangered;
+    border-right: 12px dotted;
+    border-bottom: 14px double green;
+}
